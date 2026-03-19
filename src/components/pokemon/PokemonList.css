@@ -1,0 +1,99 @@
+.pokemon-list {
+  padding: 2rem 0;
+  width: 100%;
+}
+
+.pokemon-list__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.pokemon-list__status-wrap {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pokemon-list__sentinel {
+  width: 100%;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.scanning-feedback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.scanning-text {
+  color: #00f2ff;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  letter-spacing: 3px;
+  text-shadow: 0 0 10px rgba(0, 242, 255, 0.5);
+  animation: pulseOpacity 1.5s infinite ease-in-out;
+}
+
+.scanning-bar {
+  width: 200px;
+  height: 2px;
+  background: rgba(0, 242, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.scanning-bar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, #00f2ff, transparent);
+  animation: scanProgress 2s infinite linear;
+}
+
+.pokemon-list__end-message {
+  color: rgba(0, 242, 255, 0.4);
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 4px;
+}
+
+.pokemon-list__empty {
+  text-align: center;
+  padding: 100px 20px;
+  color: #00f2ff;
+  font-family: 'Courier New', monospace;
+  opacity: 0.6;
+}
+
+@keyframes pulseOpacity {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+@keyframes scanProgress {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+@media (max-width: 600px) {
+  .pokemon-list__grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 15px;
+  }
+  
+  .pokemon-list {
+    padding: 1rem;
+  }
+}

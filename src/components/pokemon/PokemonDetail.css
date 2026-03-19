@@ -1,0 +1,125 @@
+.pokemon-detail {
+  width: 100%;
+  height: 100%;
+  background: #111;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+}
+
+.pokemon-detail__layout {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  width: 100%;
+}
+
+.pokemon-detail__left {
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  background-image: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.3) 100%);
+}
+
+.pokemon-detail__image-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.pokemon-detail__image {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  filter: drop-shadow(0 15px 30px rgba(0,0,0,0.4));
+  transition: transform 0.3s ease;
+}
+
+.pokemon-detail__footer-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: rgba(0, 0, 0, 0.4);
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.f-stat { text-align: center; }
+.f-stat .label { font-size: 10px; color: rgba(255,255,255,0.6); display: block; }
+.f-stat .value { font-weight: 700; color: #fff; font-family: monospace; }
+
+.pokemon-detail__right {
+  padding: 45px;
+  overflow-y: auto;
+  background: #181a1e;
+}
+
+.detail-section { margin-bottom: 30px; }
+.detail-section h4 {
+  color: #00f2ff;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  border-left: 3px solid #00f2ff;
+  padding-left: 10px;
+}
+
+.tag-list { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.ability-tag, .move-tag {
+  background: #252a30;
+  border: 1px solid #333;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  text-transform: capitalize;
+}
+
+.ability-tag.hidden {
+  border-color: #ff00ff; 
+  color: #ff00ff;
+  background: rgba(255, 0, 255, 0.1);
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.status-badge {
+  padding: 6px 16px;
+  font-family: 'Monaco', 'Consolas', monospace;
+  font-size: 10px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  clip-path: polygon(10% 0%, 100% 0%, 90% 100%, 0% 100%);
+  color: #000 !important;
+  border: none;
+  display: inline-block;
+}
+
+.mythical {
+  background: #ff00ff;
+  box-shadow: 0 0 15px rgba(255, 0, 255, 0.5);
+  
+}
+
+.legendary {
+  background: #ffd700;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+.status-badge {
+  animation: tag-alert 2s infinite ease-in-out;
+}
+
+@keyframes tag-alert {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.2); }
+}

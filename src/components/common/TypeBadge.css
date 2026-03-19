@@ -1,0 +1,38 @@
+.type-badge {
+  display: inline-block;
+  text-transform: uppercase;
+  font-weight: 800;
+  font-family: 'Courier New', monospace;
+  /* Solid background prevents blending with the panel color */
+  background: #0a0a0a; 
+  /* The border color should be passed via inline style or class */
+  border: 1px solid currentColor; 
+  border-radius: 4px;
+  letter-spacing: 1px;
+  /* Glow effect makes the badge look like a HUD element */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5), inset 0 0 4px currentColor;
+  color: inherit; 
+}
+
+/* Updated Sizes for better legibility */
+.type-badge--small { 
+  padding: 2px 8px; 
+  font-size: 10px; 
+}
+
+.type-badge--medium { 
+  padding: 5px 12px; 
+  font-size: 12px; 
+}
+
+.type-badge--large { 
+  padding: 8px 20px; 
+  font-size: 15px; 
+  border-width: 2px;
+}
+
+/* Optional: Add a subtle hover effect if they are clickable */
+.type-badge:hover {
+  filter: brightness(1.2);
+  box-shadow: 0 0 15px currentColor;
+}

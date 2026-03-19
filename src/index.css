@@ -1,0 +1,24 @@
+:root {
+  --bg-dark: #050a14;
+  --neon-cyan: #00f2ff;
+  --neon-glow: 0 0 10px rgba(0, 242, 255, 0.5);
+  --glass-bg: rgba(0, 242, 255, 0.05);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-dark); 
+  color: var(--neon-cyan);
+  font-family: 'Orbitron', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #0a1929; }
+::-webkit-scrollbar-thumb { 
+  background: var(--neon-cyan); 
+  box-shadow: var(--neon-glow);
+}

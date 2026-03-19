@@ -1,0 +1,35 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  gap: 8px;
+  border: 1px solid transparent;
+  font-family: inherit;
+}
+
+.button--primary { background: #00f2ff; color: #050a14; }
+.button--primary:hover:not(:disabled) { box-shadow: 0 0 15px rgba(0, 242, 255, 0.5); }
+
+.button--secondary { background: rgba(255, 255, 255, 0.05); color: #fff; border-color: rgba(255, 255, 255, 0.1); }
+.button--secondary:hover:not(:disabled) { background: rgba(255, 255, 255, 0.1); }
+
+.button--outline { background: transparent; color: #00f2ff; border-color: #00f2ff; }
+.button--danger { background: rgba(255, 59, 59, 0.2); color: #ff3b3b; border-color: #ff3b3b; }
+
+.button:disabled { opacity: 0.5; cursor: not-allowed; filter: grayscale(1); }
+.button--full-width { width: 100%; }
+
+.button__spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }

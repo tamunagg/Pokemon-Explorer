@@ -1,0 +1,51 @@
+/* Modal.css - Cinematic Glass Frame */
+.modal__overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 12, 0.85); /* Slightly lighter for better contrast */
+  backdrop-filter: blur(12px) saturate(180%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 40px;
+}
+
+.modal {
+  position: relative;
+  background: rgba(15, 23, 42, 0.6); /* Translucent obsidian glass */
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 32px; /* Smoother, more premium rounding */
+  max-width: 1050px;
+  width: 100%;
+  height: 680px;
+  overflow: hidden;
+  box-shadow: 
+    0 25px 50px -12px rgba(0, 0, 0, 0.5),
+    inset 0 0 24px rgba(0, 242, 255, 0.03);
+  display: flex;
+}
+
+.modal__close {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.6);
+  width: 36px;
+  height: 36px;
+  border-radius: 12px; /* Matching the tech-rounded vibe */
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  z-index: 100;
+}
+
+.modal__close:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transform: translateY(-1px);
+}
